@@ -1,0 +1,7 @@
+:root { color-scheme: light dark; --ink: #101214; --soft: #6c7079; --line: #e6e8eb; --main: #0c7c59; --paper: #fff }
+@media (prefers-color-scheme: dark) { :root { --ink: #fff; --soft: #9a9ea6; --line: #2a2d31; --main: #46c08f; --paper: #000 } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.55 -apple-system, system-ui, sans-serif }
+main { max-width: 640px; margin: 0 auto; padding: 56px 20px 80px }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px }
+h2 { font-size: 19px; margin: 32px 0 4px; padding-top: 24px; border-top: 1px solid var(--line) }
+p { margin: 8px 0 } .soft { color: var(--soft) } a { color: var(--main) }
